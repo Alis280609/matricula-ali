@@ -1,0 +1,169 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at 20% 20%, #0d0221, #1a237e 80%);
+  background-attachment: fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  color: #e0f7fa;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgba(13, 20, 37, 0.85);
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  padding: 30px;
+  animation: fadeIn 1s ease-in;
+  border: 1px solid rgba(0, 255, 255, 0.3);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #00e5ff;
+  text-shadow: 0 0 8px #00e5ff;
+}
+
+/* Tarjeta */
+.card {
+  background-color: rgba(20, 30, 50, 0.85);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+  margin-bottom: 25px;
+  animation: slideUp 0.8s ease-out;
+}
+
+/* Campos */
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: bold;
+  color: #80deea;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #4dd0e1;
+  border-radius: 8px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #e0f7fa;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: #00bcd4;
+  box-shadow: 0 0 6px #00bcd4;
+}
+
+/* Radios */
+.radios label {
+  margin-right: 15px;
+  color: #b2ebf2;
+}
+
+/* Botones */
+.buttons {
+  text-align: center;
+  margin-top: 20px;
+}
+
+button {
+  background: linear-gradient(90deg, #00bcd4, #3f51b5);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00e5ff, #5c6bc0);
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00e5ff;
+}
+
+/* Error */
+.error {
+  color: #ff5252;
+  font-weight: bold;
+  text-align: center;
+  margin: 10px 0;
+}
+
+/* Tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #3949ab;
+  color: #e0f7fa;
+  padding: 10px;
+  border-bottom: 2px solid #00bcd4;
+}
+
+td {
+  text-align: center;
+  padding: 8px;
+  color: #b3e5fc;
+}
+
+tr:nth-child(even) {
+  background-color: rgba(33, 33, 70, 0.7);
+}
+
+tr:nth-child(odd) {
+  background-color: rgba(20, 20, 50, 0.6);
+}
+
+/* Toast */
+.toast {
+  visibility: hidden;
+  min-width: 250px;
+  background-color: #283593;
+  color: #fff;
+  text-align: center;
+  border-radius: 8px;
+  padding: 14px;
+  position: fixed;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%);
+  font-size: 16px;
+  z-index: 1000;
+  opacity: 0;
+  transition: opacity 0.5s, bottom 0.5s;
+}
+
+.toast.show {
+  visibility: visible;
+  opacity: 1;
+  bottom: 50px;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
